@@ -3,5 +3,5 @@
 
 # Step Types
 
-# NAVIGATE
+## NAVIGATE
 * **destination**: A URL string to navigate to
